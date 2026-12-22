@@ -70,6 +70,8 @@ nothing.
 - A pandas tutorial, or performance tuning in Microsoft Fabric. For that, see the pandas skill in
   [PatrickGallucci/fabric-skills](https://github.com/PatrickGallucci/fabric-skills) (MIT).
 
+**Did this help you?** Tell me what worked and what did not: [open an issue](https://github.com/CSalcedoDataBI/pandas-for-agents/issues/new/choose). Spanish is welcome too.
+
 ## License
 
 [MIT](LICENSE).
